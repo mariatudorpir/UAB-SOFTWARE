@@ -1,7 +1,16 @@
-# 📝 Exercicis sobre tuples
+#EXERCICIS SOBRE TUPLES
 
-# 1️⃣ Crea una tupla amb els noms de 5 ciutats i mostra la segona i la penúltima ciutat.
+# Exercici 1: Crea una tupla amb els noms de 5 ciutats i mostra la segona i la penúltima ciutat.
+ciutats=("barcelona", "madrid", "valencia", "sevilla", "bilbao")
+print("La segona ciutat es:", ciutats[1])
+print("La penultima ciutat es:", ciutats[-2])
+# Exercici 2: Donada una tupla amb números enters, compta quantes vegades apareix el número 3 a la tupla.
+numeros=(1,2,3,4,2,3)
+recompte=numeros.count(3)
+print("Nombre de vegades que apareix el numero 3 en la tupla: ", recompte)
+# Exercici 3: Crea una funció que rebi una tupla amb números i retorni una tupla nova amb els números ordenats de menor a major.
+def ordenar_tupla(tuplanumeros):
+    return tuple(sorted(tuplanumeros))
 
-# 2️⃣ Donada una tupla amb números enters, compta quantes vegades apareix el número 3 a la tupla.
-
-# 3️⃣ Crea una funció que rebi una tupla amb números i retorni una tupla nova amb els números ordenats de menor a major.
+desorde=(6,5,4,3,2,1)
+print("Tupla ordenada de menor a major:", ordenar_tupla(desorde))
