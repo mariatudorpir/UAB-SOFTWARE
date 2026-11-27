@@ -9,8 +9,9 @@ numeros=(1,2,3,4,2,3)
 recompte=numeros.count(3)
 print("Nombre de vegades que apareix el numero 3 en la tupla: ", recompte)
 # Exercici 3: Crea una funció que rebi una tupla amb números i retorni una tupla nova amb els números ordenats de menor a major.
-def ordenar_tupla(tuplanumeros):
-    return tuple(sorted(tuplanumeros))
+def ordenar_tupla(desordre):
+    return tuple(sorted(desordre))
+# Utilitzem la funcio per poder crear una nova tupla (PQ NO PODEM EDITARLA), despres agafa la llista, l'ordena i la torna a convertir en tupla, y despres ensenyem en pantalla la nova tupla.
 
 desorde=(6,5,4,3,2,1)
 print("Tupla ordenada de menor a major:", ordenar_tupla(desorde))
