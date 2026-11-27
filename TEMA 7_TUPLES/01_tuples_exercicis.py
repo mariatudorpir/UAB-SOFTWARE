@@ -15,3 +15,10 @@ def ordenar_tupla(desordre):
 
 desorde=(6,5,4,3,2,1)
 print("Tupla ordenada de menor a major:", ordenar_tupla(desorde))
+
+# CORRECCIÓ
+# def ordenar_tupla(tupla_numeros):
+#    return tuple(sorted(tupla_numeros))
+# numeros_desordenats = (9, 3, 7, 1, 5)
+# numeros_ordenats = ordenar_tupla(numeros_desordenats)
+#print("Tupla ordenada:", numeros_ordenats)
